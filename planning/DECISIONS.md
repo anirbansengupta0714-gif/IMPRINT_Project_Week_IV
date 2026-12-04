@@ -18,7 +18,9 @@ I record a decision here once it is deliberately agreed. I keep proposals and un
 | 2026-12-04 | I selected The Drowned Remnants as the playable vertical slice. | It showcases exploration, biological research spaces and environmental puzzle-solving. | Scope, environment |
 | 2026-12-04 | For The Drowned Remnants, I chose mixed water depth, visible research facilities and stylized rendering. | This balances traversable dry paths, flooded spaces and readable research architecture. | Environment design |
 | 2026-12-04 | I finalized three prop selections: The Imprint Vessel, Ancient Activation Mechanism and Biological Research Apparatus. | Each reinforces a core mechanic or the history of the research complex. | Props and assets |
+| 2026-12-04 | I chose a minimal grayscale prop presentation showing only silhouette explorations and orthographic views. | I wanted simple, readable design-development sheets without large hero renders or lengthy descriptions. | Prop sheets, presentation |
+| 2026-12-04 | I completed the research study and recorded eight academic/game sources. | The sources inform biological adaptation, puzzle design, player learning, spatial orientation and environmental storytelling. | Research, design decisions |
 
 ## Still open
 
-Exact keyboard/controller bindings, individual organism abilities, specific compatible trait pairs, puzzle sequence beats, precise checkpoint placements, final moodboard references and research sources remain to be designed or documented.
+The actual moodboard reference selection and assembly, final visual flowchart polish, exact keyboard/controller bindings, individual organism abilities, specific compatible trait pairs, puzzle sequence beats and precise checkpoint placements remain to be completed or designed.

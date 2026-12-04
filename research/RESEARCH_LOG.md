@@ -1,23 +1,33 @@
 # IMPRINT — Research Log
 
-I use this log to record references that inform mechanics, visual design and environmental communication. I distinguish direct reference from general inspiration and record how each source affects my decisions.
+**Research status:** COMPLETE  
+**Research document:** [09 — Research and Design Study](../docs/09_RESEARCH_AND_DESIGN_STUDY.md)  
+**Access date:** 4 December 2026
 
-| ID | Research area | Source | Findings / application | Status |
+I used the following academic and official game sources to inform the design of IMPRINT. The notes below record what each source contributes and where I applied it. The research document distinguishes source findings from my own design observations and proposals.
+
+| ID | Source | What I studied | Application to IMPRINT | Status |
 |---|---|---|---|---|
-| R01 | Biological adaptation and transformation mechanics | To be researched | Compare how games communicate acquired abilities, transformation choices and readable player states. | TODO |
-| R02 | Environmental puzzle readability | To be researched | Study how environments teach interaction opportunities through shape, composition and progression. | TODO |
-| R03 | Overgrown ruins and ancient architecture | To be researched | Gather visual references for vegetation reclaiming built spaces, water and monumental structures. | TODO |
-| R04 | Stylized character and creature silhouettes | To be researched | Study clear silhouettes and readable forms that support transformation-based play. | TODO |
-| R05 | Abandoned biological research environments | To be researched | Gather references for specimen chambers, tanks, apparatus and believable environmental storytelling. | TODO |
+| R01 | Biewener et al. (2022), *Stability and Manoeuvrability in Animal Movement* | Animal movement, stability, manoeuvrability, modelling and robotics | Use physical function and movement as a basis for organism abilities | DONE |
+| R02 | Hunicke, LeBlanc and Zubek (2004), *MDA: A Formal Approach to Game Design and Game Research* | Mechanics, dynamics and aesthetics | Connect Imprint rules to puzzle behaviour and intended player experience | DONE |
+| R03 | Cao and Liu (2022), *Learning to Play: Understanding In-Game Tutorials...* | Tutorial research, practice, timely feedback and implicit guidance | Introduce sample collection, permanent Imprints and transformations in a readable learning sequence | DONE |
+| R04 | Feichtinger and Lankes (2025), *Where Am I? Design Pointers for Enhanced Spatial Orientation in 3D Games* | Spatial orientation and visual cues such as landmarks and boundaries | Use the sanctuary, arches, bridges and water-level changes as spatial landmarks | DONE |
+| R05 | Fernández-Vara (2011), *Game Spaces Speak Volumes: Indexical Storytelling* | Communicating past events through game spaces and objects | Use abandoned specimen chambers, broken containment and research apparatus as environmental storytelling | DONE |
+| R06 | ACE Team / Good Shepherd Entertainment, *The Eternal Cylinder* | Mutation acquisition, ability combinations and biological evolution | Study how physical traits unlock new traversal and gameplay possibilities | DONE |
+| R07 | Nintendo, *Metroid Dread* | Ability-based progression and environmental gating | Make obstacles communicate useful physical interactions and new routes | DONE |
+| R08 | Unknown Worlds Entertainment, *Subnautica* | Underwater exploration, depth, environment variation and wildlife | Inform the mixed water depth and exploratory atmosphere of The Drowned Remnants | DONE |
 
-## Source recording template
+## Source links
 
-For every source, record:
-- Title and creator / publisher
-- URL or book details
-- Access date
-- What I observed
-- Whether it is a direct reference or general inspiration
-- How it informs IMPRINT
+- R01 — https://doi.org/10.1098/rspb.2021.2492
+- R02 — https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/
+- R03 — https://doi.org/10.1016/j.heliyon.2022.e11482
+- R04 — https://doi.org/10.1145/3723498.3723826
+- R05 — https://doi.org/10.26503/dl.v2011i1.512
+- R06 — https://store.epicgames.com/p/the-eternal-cylinder
+- R07 — https://metroid.nintendo.com/dread/samus/
+- R08 — https://store.steampowered.com/app/264710/Subnautica/
 
-No research findings or source citations have been fabricated in this log. All entries above remain pending until sources are collected.
+## Scope note
+
+The sources inform design decisions, but they do not prove that a proposed IMPRINT mechanic will work. Trait combinations, tutorial timing, puzzle sequence, checkpoint placement and individual organism abilities still need to be designed, prototyped and tested.

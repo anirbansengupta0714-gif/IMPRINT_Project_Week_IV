@@ -10,11 +10,11 @@ The planned game progression moves through three environments:
 
 ## Core gameplay flow
 
-Start level → Explore environment → Discover organism → Collect biological sample → Add permanent Imprint → Configure compatible traits outside active puzzle sequences → Enter puzzle sequence → Use current adaptation to solve environmental challenge.
+Start level → Explore environment → Discover organism → Collect biological sample → Add permanent Imprint → Configure compatible traits outside active puzzle sequences → Enter puzzle sequence → Use current configuration to solve environmental challenge.
 
 **Success branch:** Complete main puzzle → Activate required ancient mechanism → Reach exit → Complete level / progress.
 
-**Failure branch:** Fail active challenge → Return to latest checkpoint → Retry with current available Imprints and a prepared configuration.
+**Failure branch:** Fail active challenge → Return to latest checkpoint → Prepare a configuration outside the active puzzle sequence → Retry.
 
 ## Transformation decision
 
@@ -30,4 +30,4 @@ After progressing through the planned environments, the player reaches the Ancie
 
 ## Diagram status
 
-This is the written flow specification. A visual flowchart still needs to be produced and placed in `flowcharts/`. Exact puzzle beats, organism abilities, mechanism dependencies and checkpoint positions remain to be designed; they should not be invented in the final diagram.
+The written flow specification and a Mermaid draft are present in `flowcharts/IMPRINT_GAME_FLOW.mmd`. The final presentation-ready diagram still needs to be reviewed for visual hierarchy, level/rule coverage and clear success/failure paths. Exact puzzle beats, organism abilities, mechanism dependencies and checkpoint positions remain to be designed; they should not be invented in the final diagram.

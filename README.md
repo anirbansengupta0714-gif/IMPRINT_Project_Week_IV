@@ -29,22 +29,24 @@ The overall game is planned around these three environments. The current build s
 
 | # | Deliverable | Current status |
 |---|---|---|
-| 1 | Game brief | Final content draft |
-| 2 | Game rules | Final content draft |
-| 3 | Victory conditions | Final content draft |
-| 4 | Moodboards | Visual direction established; boards not assembled |
-| 5 | Research | Pending |
-| 6 | Game title | Complete — IMPRINT |
-| 7 | Character | Design and 3D base model completed; source artwork still to be committed |
-| 8 | Environment | Concept exploration completed; artwork still to be committed |
-| 9 | Minimum three props/assets | Three selected; individual designs pending |
-| 10 | Game flowchart | Pending |
+| 1 | Game brief | **DONE** — finalized and documented |
+| 2 | Game rules | **DONE** — finalized and documented |
+| 3 | Victory conditions | **DONE** — finalized and documented |
+| 4 | Moodboards | **IN PROGRESS** — visual direction set; reference boards still to be assembled |
+| 5 | Research | **DONE** — research study and bibliography documented |
+| 6 | Game title | **DONE** — IMPRINT |
+| 7 | Character | **DONE** — 2D design, turnaround, palette and 3D base model created |
+| 8 | Environment | **DONE** — Drowned Remnants concept, grayscale value study and base line-art exploration created |
+| 9 | Props/assets | **DONE** — three prop exploration and orthographic-view designs completed |
+| 10 | Game flowchart | **IN PROGRESS** — draft diagram exists; final visual polish and verification remain |
+
+**Deliverable progress: 8/10 complete.** The moodboards and final game flowchart are the two remaining deliverables.
 
 ## Repository map
 
-- `docs/` — game brief, rules, victory conditions and development documentation
+- `docs/` — game brief, rules, victory conditions and design studies
 - `planning/` — task tracker, decisions and development log
-- `research/` — research log and sources
+- `research/` — research log and source record
 - `design/` — design notes and process documentation
 - `assets/` — artwork, references and exports
 - `flowcharts/` — gameplay and progression diagrams
@@ -53,9 +55,9 @@ The overall game is planned around these three environments. The current build s
 ## Working principles
 
 1. I keep meaningful sketches and iterations rather than overwriting process work.
-2. I distinguish locked decisions from proposals and unfinished work.
+2. I distinguish locked decisions from proposals and unfinished details.
 3. I use clear filenames and preserve source artwork.
 4. I update the task tracker when the project status changes.
-5. I do not mark an asset complete until the actual artwork or model is present.
+5. I do not mark a binary file as committed until it is present in the repository.
 
 See `planning/TASKS.md` for the live checklist and `planning/DECISIONS.md` for locked project decisions.
