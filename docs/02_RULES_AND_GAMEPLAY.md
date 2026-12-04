@@ -1,27 +1,72 @@
-# 02 — Rules and Gameplay (working document)
+# 02 — Game Rules and Gameplay
 
-## Existing control proposal
-- Movement: WASD / left stick
-- Camera: mouse / right stick
-- Jump: Space / A
-- Imprint: E / RT
-- Switch form: Q / LB-RB
-- Sprint: Shift / LT
-- Pause: Esc / Menu
+## 1. Basic rules
 
-## Existing mechanic scope
-Forms may alter size, weight, movement, physical interaction and other properties. The pitch does not yet specify exact numerical limits or a complete rule system.
+- IMPRINT is a single-player, third-person puzzle-adventure.
+- The player explores, collects biological samples and uses acquired traits to solve environmental puzzles.
+- Progression is based on exploration, experimentation and environmental interaction.
+- Players are encouraged to discover different ways of overcoming obstacles.
 
-## Decisions required
-- What qualifies as an imprintable target?
-- Is there a maximum number of stored forms?
-- Can the player switch forms at any time, or only at specific moments?
-- Does imprinting have a duration, energy cost or cooldown?
-- What happens if a form is hit, damaged or obstructed?
-- What are the fail, reset and checkpoint rules?
-- What is the win condition for an individual level and for the whole game?
+## 2. Biological sample collection
 
-## Gameplay loop — initial hypothesis
-Observe the obstacle → identify a useful property → imprint a form → use that property → reach a new space or solve the puzzle → encounter a more complex challenge.
+- Different organisms contain biological traits that can be acquired by the player.
+- The player interacts with an organism to collect a biological sample.
+- Sample collection is a short interaction rather than a lengthy process.
+- Once acquired, an Imprint remains permanently available.
+- Previously collected Imprints do not need to be collected again.
 
-This is a proposed loop derived from the pitch, not a finalized rule specification.
+## 3. Imprints and transformations
+
+Acquired biological traits are called **Imprints**. They let the player adapt their body and gain different ways of interacting with the environment.
+
+### Partial transformation
+- The player retains their humanoid form.
+- Selected body parts adapt according to the chosen biological traits.
+- Multiple compatible traits can be combined.
+
+### Complete transformation
+- The player transforms entirely into a discovered organism.
+- Complete transformations are selected through a transformation menu.
+- The selected organism's form offers a different way to approach environmental challenges.
+
+## 4. Trait combinations
+
+- Players can combine acquired traits to create different adaptations.
+- Most traits can be combined freely.
+- Certain combinations require biological compatibility.
+- The game encourages experimentation instead of restricting players to one fixed combination or puzzle solution.
+
+## 5. Transformation management
+
+- Players can manage and change active traits at any time outside active puzzle sequences.
+- Trait configurations cannot be changed while an active puzzle sequence is in progress.
+- The player uses the current configuration until the sequence is completed or failed.
+
+## 6. Environmental puzzle rules
+
+- Puzzles are approached by observing obstacles and using acquired biological traits.
+- Different transformations and trait combinations can provide different ways to interact with the environment.
+- Players are encouraged to experiment with their available abilities.
+- Compatibility requirements may limit specific combinations where necessary.
+
+## 7. Failure and checkpoints
+
+- When the player fails an active challenge, they return to the latest checkpoint.
+- The player resumes from that checkpoint rather than restarting the entire level.
+
+## 8. Level progression
+
+To complete a level, the player must:
+1. Complete the main environmental puzzle.
+2. Activate the required ancient mechanism or mechanisms.
+3. Reach the level exit.
+
+All three requirements are needed to complete the level and progress.
+
+## 9. Core rule
+
+The player's abilities are not limited to their original body. Every discovered organism can potentially provide a new way to interact with the environment. The player must explore, collect, adapt and experiment to progress.
+
+## 10. Not yet specified
+
+Exact controller/keyboard bindings, individual organism abilities, numerical limits, specific compatibility pairs and the detailed puzzle sequence for the Drowned Remnants have not yet been finalized. These should be added only when designed and tested.

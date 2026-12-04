@@ -2,45 +2,60 @@
 
 **Course:** Lab 2 GAD, Semester 3  
 **Project week:** 30 November–4 December 2026  
-**Working genre:** Third-person puzzle-adventure
+**Genre:** Single-player, third-person puzzle-adventure  
+**Playable vertical slice:** The Drowned Remnants
 
-## Project premise
+> **Don't find a way through. Become the way through.**
 
-> Don't find a way through. Become the way through.
+## Project overview
 
-IMPRINT is a third-person puzzle-adventure built around taking the form of things encountered in the world. The player can imitate creatures, objects and environmental elements, gaining their physical properties to overcome obstacles. The central design challenge is to read a situation, identify a useful form and use its properties to make a way forward.
+IMPRINT is a third-person puzzle-adventure about biological adaptation and environmental puzzle-solving. I play as a curious wanderer who collects biological samples from organisms and uses their traits to adapt their body. Rather than relying on conventional tools, I want the player to become capable of overcoming obstacles by changing their own biology.
 
-This premise is taken from the existing IMPRINT pitch. The world, protagonist, narrative motivation, level structure and final visual direction are **not yet locked**. Do not treat exploratory ideas as approved canon until recorded in `planning/DECISIONS.md`.
+The protagonist is a being created through the biological experiments of an ancient civilisation. That civilisation became extinct through its own experimentation. The player gradually uncovers the connection between their existence and the civilisation's downfall.
+
+## Core loop
+
+Explore → discover organisms → collect samples → permanently acquire Imprints → configure compatible traits → solve environmental puzzles → activate ancient mechanisms → reach the exit.
+
+## World progression
+
+1. **The Forgotten Wilds** — an overgrown natural environment introducing exploration and basic Imprints.
+2. **The Drowned Remnants** — a partially flooded ancient research complex; this is the selected playable vertical slice.
+3. **The Ancient Sanctuary** — the civilisation's original research site and the location of the final challenge and narrative revelation.
+
+The overall game is planned around these three environments. The current build scope is the Drowned Remnants only; the other two are progression context, not claims of completed playable levels.
 
 ## Assignment deliverables
 
-- [ ] Defined game brief
-- [ ] Rules and victory conditions
-- [ ] Gameplay flowchart showing levels, rules and winning criteria
-- [ ] Moodboards and relevant research
-- [ ] Final game title treatment
-- [ ] One character: sketches, process and final design
-- [ ] Developed environment
-- [ ] Minimum three developed props/assets
+| # | Deliverable | Current status |
+|---|---|---|
+| 1 | Game brief | Final content draft |
+| 2 | Game rules | Final content draft |
+| 3 | Victory conditions | Final content draft |
+| 4 | Moodboards | Visual direction established; boards not assembled |
+| 5 | Research | Pending |
+| 6 | Game title | Complete — IMPRINT |
+| 7 | Character | Design and 3D base model completed; source artwork still to be committed |
+| 8 | Environment | Concept exploration completed; artwork still to be committed |
+| 9 | Minimum three props/assets | Three selected; individual designs pending |
+| 10 | Game flowchart | Pending |
 
 ## Repository map
 
-- `docs/` — written project documentation
-- `planning/` — task tracker, schedule and decisions
-- `research/` — research notes and source log
-- `design/` — character, environment and prop development
-- `assets/` — working images, references, exports and final assets
+- `docs/` — game brief, rules, victory conditions and development documentation
+- `planning/` — task tracker, decisions and development log
+- `research/` — research log and sources
+- `design/` — design notes and process documentation
+- `assets/` — artwork, references and exports
 - `flowcharts/` — gameplay and progression diagrams
-- `deliverables/` — submission-ready exports
+- `deliverables/` — final submission exports
 
-## Working rules
+## Working principles
 
-1. Keep original sketches and iterations; do not overwrite meaningful process work.
-2. Use clear filenames: `YYYY-MM-DD_subject_iteration.ext`.
-3. Record major creative decisions in `planning/DECISIONS.md`.
-4. Separate researched facts, ideas under consideration and locked decisions.
-5. Update `planning/TASKS.md` whenever work is completed or priorities change.
+1. I keep meaningful sketches and iterations rather than overwriting process work.
+2. I distinguish locked decisions from proposals and unfinished work.
+3. I use clear filenames and preserve source artwork.
+4. I update the task tracker when the project status changes.
+5. I do not mark an asset complete until the actual artwork or model is present.
 
-## Current status
-
-Project repository initialized. The original IMPRINT pitch is the starting point; the game's fiction and visual direction remain open for development.
+See `planning/TASKS.md` for the live checklist and `planning/DECISIONS.md` for locked project decisions.
