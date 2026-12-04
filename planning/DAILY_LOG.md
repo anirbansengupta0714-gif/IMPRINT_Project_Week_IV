@@ -13,5 +13,6 @@
 - I developed the Drowned Remnants environment through stylized grayscale, flat-value and simplified line-art explorations.
 - I completed the three prop concepts: The Imprint Vessel, Ancient Activation Mechanism and Biological Research Apparatus.
 - I completed the research study and source log.
+- I assembled a credited visual reference board covering overgrown architecture, underwater exploration, creatures, biological research and environmental traversal.
 - I completed the overall progression and detailed Drowned Remnants flowchart, including success and failure branches.
-- Next: assemble actual moodboards, commit the completed artwork/model files and prepare final submission exports.
+- Next: commit the completed artwork/model source files and prepare final submission exports.

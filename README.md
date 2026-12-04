@@ -32,7 +32,7 @@ The overall game is planned around these three environments. The current playabl
 | 1 | Game brief | **DONE** — finalized and documented |
 | 2 | Game rules | **DONE** — finalized and documented |
 | 3 | Victory conditions | **DONE** — finalized and documented |
-| 4 | Moodboards | **IN PROGRESS** — visual direction set; actual reference boards and source credits remain to be assembled |
+| 4 | Moodboards | **DONE** — credited visual reference board assembled |
 | 5 | Research | **DONE** — research study and bibliography documented |
 | 6 | Game title | **DONE** — IMPRINT |
 | 7 | Character | **DONE** — 2D design, turnaround, palette and 3D base model created |
@@ -40,7 +40,7 @@ The overall game is planned around these three environments. The current playabl
 | 9 | Props/assets | **DONE** — three prop exploration and orthographic-view designs completed |
 | 10 | Game flowchart | **DONE** — final flow and rendered diagram completed |
 
-**Deliverable progress: 9/10 complete.** Moodboards are the one remaining assignment deliverable. The final flowchart is complete.
+**Design and documentation deliverables: 10/10 complete.** The remaining production tasks are committing the final character/environment/prop source files and assembling final submission exports.
 
 ## Repository map
 
@@ -60,4 +60,4 @@ The overall game is planned around these three environments. The current playabl
 4. I update the task tracker when the project status changes.
 5. I do not mark a binary file as committed until it is present in the repository.
 
-See `planning/TASKS.md` for the live checklist, `planning/DECISIONS.md` for locked project decisions and `flowcharts/IMPRINT_Game_Flowchart.md` for the final flowchart preview.
+See `planning/TASKS.md` for the live checklist, `planning/DECISIONS.md` for locked project decisions, `docs/08_MOODBOARD_DIRECTION.md` for the visual reference board and `flowcharts/IMPRINT_Game_Flowchart.md` for the final flowchart preview.
