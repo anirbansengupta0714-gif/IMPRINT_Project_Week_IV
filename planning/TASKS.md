@@ -16,20 +16,19 @@
 | 7 | Character | DONE | 2D design, turnaround, palette and 3D base model completed; source assets still need committing |
 | 8 | Environment | DONE | Drowned Remnants concept, grayscale value study and simplified base line-art exploration completed; source assets still need committing |
 | 9 | Props & Assets | DONE | Three prop concepts selected; silhouette exploration and orthographic-view design sheet completed; source asset still needs committing |
-| 10 | Game Flowchart | DOING | Mermaid draft exists; create and verify the final presentation-ready visual diagram |
+| 10 | Game Flowchart | DONE | Final overall progression and Drowned Remnants gameplay flow completed; editable Mermaid source and rendered diagram created |
 
 ## Current scope
 
 - **Playable vertical slice:** The Drowned Remnants.
 - **Overall planned progression:** The Forgotten Wilds → The Drowned Remnants → The Ancient Sanctuary.
-- The other two environments are part of the planned full-game progression; they are not being claimed as completed playable levels.
+- The Forgotten Wilds and Ancient Sanctuary are part of the planned full-game progression; they are not being claimed as completed playable builds.
 
-## Immediate priorities
+## Remaining priority
 
-1. Assemble the moodboards using credited visual references.
-2. Refine and export the final game flowchart.
-3. Copy the completed character, environment and prop artwork/model files into the matching `assets/` folders.
-4. Assemble and quality-check final submission exports.
+1. Assemble the moodboards using actual credited visual references.
+2. Copy the completed character, environment and prop artwork/model files into the matching `assets/` folders.
+3. Assemble and quality-check final submission exports.
 
 ## Submission check
 
@@ -39,7 +38,7 @@
 - [x] The Drowned Remnants environment concept and visual exploration are complete.
 - [x] Three prop designs and their exploration/orthographic sheet are complete.
 - [x] Research study and source log are complete.
+- [x] Overall progression and Drowned Remnants gameplay flowchart are complete.
 - [ ] Moodboards are assembled and credited.
-- [ ] Final visual game flowchart is completed and verified.
 - [ ] Final artwork and model source files are committed to the repository.
 - [ ] All final exports are stored in `deliverables/` and checked.

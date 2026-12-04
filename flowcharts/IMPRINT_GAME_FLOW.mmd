@@ -1,21 +1,33 @@
 flowchart TD
-    A([Enter The Drowned Remnants]) --> B[Explore the environment]
-    B --> C[Discover an organism]
-    C --> D[Collect a biological sample]
-    D --> E[Acquire a permanent Imprint]
-    E --> F[Manage traits and transformations<br/>outside active puzzle sequences]
-    F --> G[Begin active puzzle sequence]
-    G --> H[Use current configuration<br/>to solve the environmental puzzle]
-    H --> I{Puzzle successful?}
-    I -- No --> J[Return to latest checkpoint]
-    J --> F
-    I -- Yes --> K[Complete the main puzzle]
-    K --> L[Activate required ancient mechanism]
-    L --> M[Reach the level exit]
-    M --> N([Drowned Remnants vertical slice complete])
+    Start([Game Start]) --> Wilds[The Forgotten Wilds<br/>Introduction to exploration and basic Imprints]
+    Wilds --> Remnants[The Drowned Remnants<br/>PLAYABLE VERTICAL SLICE]
+    Remnants --> Enter[Enter the flooded research complex]
+    Enter --> Explore[Explore dry paths, shallow water and deeper sections]
+    Explore --> Found{Organism discovered?}
+    Found -- No --> Explore
+    Found -- Yes --> Sample[Collect a biological sample]
+    Sample --> Imprint[Acquire a permanent Imprint]
+    Imprint -- Continue exploring --> Explore
+    Imprint --> Configure[Configure adaptation outside an active puzzle sequence<br/>Partial or complete transformation<br/>Combine compatible traits]
+    Configure --> Begin[Begin active puzzle sequence<br/>Configuration becomes locked]
+    Begin --> Use[Use current traits / form to approach the environmental puzzle]
+    Use --> Solved{Main puzzle solved?}
+    Solved -- No --> Failure[Challenge failed]
+    Failure --> Checkpoint[Return to latest checkpoint]
+    Checkpoint --> Reconfigure[Reconfigure traits outside the active sequence]
+    Reconfigure --> Begin
+    Solved -- Yes --> MainComplete[Main environmental puzzle complete]
+    MainComplete --> Mechanism[Activate required ancient mechanism(s)]
+    Mechanism --> Exit[Reach the level exit]
+    Exit --> SliceComplete([Drowned Remnants vertical slice complete])
+    SliceComplete --> Sanctuary[The Ancient Sanctuary<br/>Planned final environment]
+    Sanctuary --> FinalChallenge[Complete the final challenge]
+    FinalChallenge --> Reveal[Discover the truth about the protagonist's creation and the civilisation's downfall]
+    Reveal --> End([Full game conclusion])
 
-    subgraph Full_Game_Progression[Planned overall game progression]
-      O[The Forgotten Wilds] --> P[The Drowned Remnants]
-      P --> Q[The Ancient Sanctuary]
-      Q --> R[Final challenge and revelation]
+    subgraph CoreRules[Rules that affect progression]
+      Persist[Collected Imprints remain permanently available]
+      Transform[Partial form retains humanoid identity<br/>Complete form transforms into a discovered organism]
+      Combine[Most traits combine freely<br/>Some require biological compatibility]
+      Lock[Configuration cannot change during an active puzzle sequence]
     end

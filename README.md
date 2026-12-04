@@ -23,7 +23,7 @@ Explore → discover organisms → collect samples → permanently acquire Impri
 2. **The Drowned Remnants** — a partially flooded ancient research complex; this is the selected playable vertical slice.
 3. **The Ancient Sanctuary** — the civilisation's original research site and the location of the final challenge and narrative revelation.
 
-The overall game is planned around these three environments. The current build scope is the Drowned Remnants only; the other two are progression context, not claims of completed playable levels.
+The overall game is planned around these three environments. The current playable vertical slice is the Drowned Remnants; the other two are progression context, not claims of completed playable builds.
 
 ## Assignment deliverables
 
@@ -32,15 +32,15 @@ The overall game is planned around these three environments. The current build s
 | 1 | Game brief | **DONE** — finalized and documented |
 | 2 | Game rules | **DONE** — finalized and documented |
 | 3 | Victory conditions | **DONE** — finalized and documented |
-| 4 | Moodboards | **IN PROGRESS** — visual direction set; reference boards still to be assembled |
+| 4 | Moodboards | **IN PROGRESS** — visual direction set; actual reference boards and source credits remain to be assembled |
 | 5 | Research | **DONE** — research study and bibliography documented |
 | 6 | Game title | **DONE** — IMPRINT |
 | 7 | Character | **DONE** — 2D design, turnaround, palette and 3D base model created |
 | 8 | Environment | **DONE** — Drowned Remnants concept, grayscale value study and base line-art exploration created |
 | 9 | Props/assets | **DONE** — three prop exploration and orthographic-view designs completed |
-| 10 | Game flowchart | **IN PROGRESS** — draft diagram exists; final visual polish and verification remain |
+| 10 | Game flowchart | **DONE** — final flow and rendered diagram completed |
 
-**Deliverable progress: 8/10 complete.** The moodboards and final game flowchart are the two remaining deliverables.
+**Deliverable progress: 9/10 complete.** Moodboards are the one remaining assignment deliverable. The final flowchart is complete.
 
 ## Repository map
 
@@ -60,4 +60,4 @@ The overall game is planned around these three environments. The current build s
 4. I update the task tracker when the project status changes.
 5. I do not mark a binary file as committed until it is present in the repository.
 
-See `planning/TASKS.md` for the live checklist and `planning/DECISIONS.md` for locked project decisions.
+See `planning/TASKS.md` for the live checklist, `planning/DECISIONS.md` for locked project decisions and `flowcharts/IMPRINT_Game_Flowchart.md` for the final flowchart preview.

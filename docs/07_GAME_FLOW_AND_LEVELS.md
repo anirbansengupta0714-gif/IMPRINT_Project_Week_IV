@@ -4,30 +4,47 @@
 
 The planned game progression moves through three environments:
 
-1. **The Forgotten Wilds** — introduction to exploration, organism discovery and basic Imprints.
-2. **The Drowned Remnants** — partially flooded ancient research complex; selected playable vertical slice.
-3. **The Ancient Sanctuary** — final challenge and revelation about the protagonist's creation and the civilisation's downfall.
+1. **The Forgotten Wilds** — an overgrown natural environment introducing exploration, organism discovery and basic Imprints.
+2. **The Drowned Remnants** — a partially flooded ancient research complex; this is the selected playable vertical slice.
+3. **The Ancient Sanctuary** — the original research site, where the final challenge reveals the protagonist's origins and the civilisation's downfall.
+
+The Forgotten Wilds and Ancient Sanctuary are part of the planned overall journey. The Drowned Remnants is the selected playable vertical slice; the other environments are not being claimed as completed playable builds.
 
 ## Core gameplay flow
 
-Start level → Explore environment → Discover organism → Collect biological sample → Add permanent Imprint → Configure compatible traits outside active puzzle sequences → Enter puzzle sequence → Use current configuration to solve environmental challenge.
+Explore the environment → discover an organism → collect a biological sample → permanently acquire the Imprint → configure traits and transformations outside an active puzzle sequence → begin the puzzle sequence → use the current configuration to solve the environmental challenge.
 
-**Success branch:** Complete main puzzle → Activate required ancient mechanism → Reach exit → Complete level / progress.
+**Exploration branch:** If no organism is found, continue exploring. After collecting an Imprint, the player may continue exploring for more organisms or prepare an adaptation.
 
-**Failure branch:** Fail active challenge → Return to latest checkpoint → Prepare a configuration outside the active puzzle sequence → Retry.
+**Success branch:** Complete the main environmental puzzle → activate the required ancient mechanism(s) → reach the level exit → complete the level.
 
-## Transformation decision
+**Failure branch:** Fail the active challenge → return to the latest checkpoint → adjust the configuration outside the active sequence → retry the puzzle.
 
-Outside an active puzzle sequence, the player can manage traits and transformations. During an active puzzle sequence, the configuration is locked until the sequence is completed or failed.
+## Transformation and configuration rules
+
+- Partial transformation keeps the protagonist in a humanoid form while adapting selected body parts.
+- Complete transformation changes the protagonist fully into a discovered organism and is selected through a transformation menu.
+- Most traits can be combined freely; some combinations require biological compatibility.
+- Collected Imprints remain permanently available.
+- Players can change configurations outside active puzzle sequences. The selected configuration is locked during an active sequence.
 
 ## Vertical slice flow — The Drowned Remnants
 
-Enter the research ruins → Explore dry, shallow-water and deeper-water areas → Discover organisms → Collect Imprints → Prepare partial or complete transformations → Attempt the main environmental puzzle → Activate required ancient mechanism → Reach the exit → Vertical slice complete.
+Enter the flooded research complex → explore dry pathways, shallow water and deeper sections → discover organisms → collect samples and acquire permanent Imprints → prepare partial or complete transformations → attempt the main environmental puzzle → activate the required ancient mechanism(s) → reach the exit.
 
-## Full-game ending
+If the player fails the active challenge, they return to the latest checkpoint and can prepare a different configuration before retrying.
 
-After progressing through the planned environments, the player reaches the Ancient Sanctuary. Completing its final challenge reveals the truth about the protagonist's creation and the ancient civilisation's downfall.
+## Full-game conclusion
 
-## Diagram status
+After the planned progression through the environments, the player reaches the Ancient Sanctuary. Completing its final challenge reveals the truth about the protagonist's creation and the ancient civilisation's downfall.
 
-The written flow specification and a Mermaid draft are present in `flowcharts/IMPRINT_GAME_FLOW.mmd`. The final presentation-ready diagram still needs to be reviewed for visual hierarchy, level/rule coverage and clear success/failure paths. Exact puzzle beats, organism abilities, mechanism dependencies and checkpoint positions remain to be designed; they should not be invented in the final diagram.
+## Diagram and completion conditions
+
+The final editable Mermaid flowchart is stored in `flowcharts/IMPRINT_GAME_FLOW.mmd`, with a GitHub-rendered preview in `flowcharts/IMPRINT_Game_Flowchart.md`.
+
+The Drowned Remnants vertical slice is complete when the player:
+1. Completes the main environmental puzzle.
+2. Activates the required ancient mechanism(s).
+3. Reaches the level exit.
+
+Exact controller bindings, organism abilities, specific compatible trait pairs, detailed puzzle beats, mechanism dependencies and checkpoint positions are not prescribed by this flowchart because those details have not yet been finalized.

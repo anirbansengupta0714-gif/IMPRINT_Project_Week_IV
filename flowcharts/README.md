@@ -1,15 +1,16 @@
 # Flowcharts
 
-The written progression specification is in `docs/07_GAME_FLOW_AND_LEVELS.md`.
+## Final game flowchart
 
-The visual diagram is not yet complete. When drawing it, show:
-- Exploration and organism discovery
-- Biological sample collection and permanent Imprint acquisition
-- Configuration before a puzzle sequence
-- Configuration lock during the sequence
-- Success: main puzzle → ancient mechanism → exit
-- Failure: return to latest checkpoint
-- Drowned Remnants as the current playable vertical slice
-- The planned overall progression toward the Ancient Sanctuary
+- `IMPRINT_GAME_FLOW.mmd` — editable Mermaid source.
+- `IMPRINT_Game_Flowchart.md` — GitHub-rendered Mermaid preview and reading notes.
 
-Do not add unconfirmed puzzle beats, organism abilities or checkpoint locations.
+The final flowchart shows:
+- Planned progression: The Forgotten Wilds → The Drowned Remnants → The Ancient Sanctuary → final challenge → narrative revelation.
+- Organism discovery and the sample-collection loop.
+- Permanent Imprint acquisition and transformation configuration.
+- Configuration lock during active puzzle sequences.
+- Puzzle success: activate required ancient mechanism(s), reach the exit and complete the vertical slice.
+- Puzzle failure: return to the latest checkpoint, reconfigure outside the sequence and retry.
+
+The Drowned Remnants is the selected playable vertical slice. Exact abilities, puzzle beats, mechanism dependencies and checkpoint positions remain intentionally unspecified until designed and tested.
